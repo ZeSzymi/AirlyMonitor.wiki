@@ -2,12 +2,9 @@
 
 Web api for managing database data
 
-## Controllers
+> Controllers
 
-> AlertDefinitionsController 
+> Services
 
-> AlertsController
 
-> InstallationsController
 
-> MeasurementsController
