@@ -49,3 +49,28 @@ builder.Services.AddCors(options =>
         });
 });
 ```
+
+Authentication and authorization is handled by built-in middlewares. Authentication is handled by identity server. Token has scope which is required by authorization middleware
+
+```
+builder.Services.AddAuthentication("Bearer")
+           .AddJwtBearer("Bearer", options =>
+           {
+               options.Authority = builder.Configuration.GetSection("Auth:Authority").Get<string>();
+
+               options.TokenValidationParameters = new TokenValidationParameters
+               {
+                   ValidateAudience = false
+               };
+           });
+
+builder.Services.AddAuthorization(options =>
+{
+    options.AddPolicy("ApiScope", policy =>
+    {
+        policy.RequireAuthenticatedUser();
+        policy.RequireClaim("scope", "api");
+    });
+});
+
+```
