@@ -118,7 +118,9 @@ Swagger initialization has been moved to extention method
                 });
             });
         }
-
+```
+SwaggerUI uses OAuth PKCE authentication method for getting token
+```
         public static void AddSwaggerUI(this WebApplication app, IConfiguration configuration) 
         {
             app.UseSwaggerUI(options =>
