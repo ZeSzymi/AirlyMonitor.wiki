@@ -1,5 +1,5 @@
 # Airly Monitor Docs
 
-> AirlyMonitor
+> [AirlyMonitor](https://github.com/ZeSzymi/AirlyMonitor/wiki/AirlyMonitor#airlymonitor)
 
 > IdentityServer
