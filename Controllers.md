@@ -1,5 +1,3 @@
-# Controllers
-
 ## AlertDefinitionsController 
 
 Controller for managing alert definitions. Alert definitions are rules which alert monitor will use while checking measurements for given installation.
