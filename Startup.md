@@ -33,3 +33,19 @@ builder.Services.AddScoped<IInstallationsService, InstallationsService>();
 builder.Services.AddScoped<IAirlyApiService, AirlyApiService>();
 builder.Services.AddScoped<IHttpService, HttpService>();
 ```
+
+Registering CORS rules from configuration
+```
+builder.Services.AddCors(options =>
+{
+    options.AddDefaultPolicy(
+        policy =>
+        {
+            var cors = builder.Configuration.GetSection("CORS:origins").Get<string[]>();
+            policy
+                .WithOrigins(cors)
+                .AllowAnyMethod()
+                .AllowAnyHeader();
+        });
+});
+```
