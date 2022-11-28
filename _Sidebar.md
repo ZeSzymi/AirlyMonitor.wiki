@@ -1,10 +1,5 @@
-<ul>
-  <li>
-    <ul>
-      <li>[Controllers](Controllers)</li>
-      <li>[Controllers](Services)</li>
-    </ul>
-</li>
-</ul>
+* [AirlyMonitor](AirlyMonitor)
 
-[test](https://github.com/ZeSzymi/AirlyMonitor/wiki/AirlyMonitor)
+  * [Controllers](Controllers)
+  
+  * [Services](Services)
