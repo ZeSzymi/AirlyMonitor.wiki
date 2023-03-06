@@ -1,0 +1,3 @@
+# Alerts Monitor
+
+This application is responsible for periodically fetching **alert definitions** and evaluating rules set in those **alert definitions**. With **alert definitions** also **measurements** and **installations** are fetched. Every **alert rule** is evaluated and if measurements cross assigned thresholds messages are published to **RabbitMQ** queue and rules get added to the **DataBase**
