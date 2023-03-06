@@ -12,3 +12,5 @@
   * [OpenIddict](OpenIddict)
 
   * [Identity-Controllers](Identity-Controllers)
+
+* [MeasurementsGenerator](MeasurementsGenerator)
