@@ -1,4 +1,4 @@
-# Measurement Simulator Services
+# Services
 
 ## MeasurementSimulatorService
 
