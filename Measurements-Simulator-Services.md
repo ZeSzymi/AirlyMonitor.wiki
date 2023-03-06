@@ -53,3 +53,35 @@ Inside the while loop, the current UTC date and time is obtained, and a new scop
             }
         }
 ```
+
+## MeasurementGenerationService
+
+The method uses LINQ's Select extension method to create a new Measurement object for each installation ID in the input list. Each Measurement object has its InstallationId property set to the corresponding installation ID. The FromDateTime and TillDateTime properties are set to the values calculated earlier for the start and end of the hour.
+
+For each Measurement object, a list of MeasurementValue objects is generated using methods that generate simulated values for various types of measurements, such as PM1, PM2.5, temperature, and humidity. Each MeasurementValue object is initialized with a simulated value for a specific type of measurement.
+
+```
+public List<Measurement> GenerateMeasurements(List<int> installationIds, DateTime utcNow)
+        {
+            var from = new DateTime(utcNow.Year, utcNow.Month, utcNow.Day, utcNow.Hour - 1, 0, 0);
+            var till = new DateTime(utcNow.Year, utcNow.Month, utcNow.Day, utcNow.Hour, 0, 0);
+
+            return installationIds.Select(id => new Measurement
+            {
+                InstallationId = id,
+                FromDateTime = from,
+                TillDateTime = till,
+                MeasurementValues = new List<MeasurementValue>
+                {
+                    GeneratePM1(),
+                    GeneratePM25(),
+                    GeneratePM10(),
+                    GeneratePressure(),
+                    GenerateHumidity(),
+                    GenerateTemperature(),
+                    GenerateNO2(),
+                    GenerateO3()
+                }
+            }).ToList();
+        }
+```
