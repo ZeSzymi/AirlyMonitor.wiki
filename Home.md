@@ -15,5 +15,5 @@
 [Swagger for AirlyMonitor](http://146.59.126.193:4200/index.html)
 
 ## Diagram
-![image](https://user-images.githubusercontent.com/34967702/224127820-5a03303e-b849-47b7-bb68-12bec58bc659.png)
+![image](https://user-images.githubusercontent.com/34967702/224128507-f16a716a-97e8-491f-9fa6-b1917ec2bf11.png)
 
